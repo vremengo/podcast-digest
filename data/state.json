@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 19,
+ "gemini_calls_today": 22,
  "gemini_day": "2026-11-28",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -1830,6 +1830,12 @@
    "status": "skipped",
    "ts": "2026-10-23T23:07:15+00:00"
   },
+  "DQwcuXgAIA0": {
+   "attempts": 0,
+   "note": "коротке: 705s",
+   "status": "skipped",
+   "ts": "2026-11-28T21:42:50+00:00"
+  },
   "DUxUGkAFmxs": {
    "attempts": 0,
    "note": "коротке: 406s",
@@ -3131,6 +3137,12 @@
    "note": "коротке: 170s",
    "status": "skipped",
    "ts": "2026-10-14T13:40:55+00:00"
+  },
+  "NRmW99kIYxo": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-11-28T21:45:05+00:00"
   },
   "NSzKc1TRJlo": {
    "attempts": 0,
@@ -4764,6 +4776,12 @@
    "status": "skipped",
    "ts": "2026-10-14T13:40:55+00:00"
   },
+  "ZdRP1CFapZw": {
+   "attempts": 0,
+   "note": "коротке: 52s",
+   "status": "skipped",
+   "ts": "2026-11-28T21:42:50+00:00"
+  },
   "ZfhlwokYmv8": {
    "attempts": 0,
    "note": "коротке: 347s",
@@ -5754,6 +5772,12 @@
    "status": "skipped",
    "ts": "2026-11-24T02:53:22+00:00"
   },
+  "gN_3rAJqd2E": {
+   "attempts": 0,
+   "note": "коротке: 93s",
+   "status": "skipped",
+   "ts": "2026-11-28T21:42:50+00:00"
+  },
   "gO5aMpFLkuw": {
    "attempts": 0,
    "note": "коротке: 320s",
@@ -6378,6 +6402,12 @@
    "status": "posted",
    "ts": "2026-10-31T12:35:36+00:00"
   },
+  "kdK-ueQhTCA": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-11-28T21:50:03+00:00"
+  },
   "kiClTcJUnhc": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -6599,6 +6629,12 @@
    "note": "коротке: 494s",
    "status": "skipped",
    "ts": "2026-11-05T23:36:34+00:00"
+  },
+  "mlam9ihnbGw": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-11-28T21:51:27+00:00"
   },
   "n1RlgdIC7Mg": {
    "attempts": 0,
