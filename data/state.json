@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 4,
+ "gemini_calls_today": 12,
  "gemini_day": "2026-12-09",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -281,6 +281,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-18T07:39:22+00:00"
+  },
+  "1KedACPCONk": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-09T18:03:41+00:00"
   },
   "1NHPDzpfR6Y": {
    "attempts": 0,
@@ -1656,6 +1662,12 @@
    "status": "skipped",
    "ts": "2026-10-19T13:06:03+00:00"
   },
+  "AMTfk4nUYsg": {
+   "attempts": 0,
+   "note": "коротке: 22s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
+  },
   "APTd0tHbtuU": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -1865,6 +1877,12 @@
    "note": "коротке: 453s",
    "status": "skipped",
    "ts": "2026-10-07T19:58:25+00:00"
+  },
+  "BxDJSjQuLJA": {
+   "attempts": 0,
+   "note": "коротке: 60s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
   },
   "Bz1HFxQA1o8": {
    "attempts": 0,
@@ -2225,6 +2243,12 @@
    "note": "коротке: 25s",
    "status": "skipped",
    "ts": "2026-10-12T22:56:18+00:00"
+  },
+  "EiSUwcyKzCU": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-09T17:59:32+00:00"
   },
   "Eisgc6cyBRQ": {
    "attempts": 0,
@@ -3000,6 +3024,12 @@
    "status": "posted",
    "ts": "2026-10-20T11:35:52+00:00"
   },
+  "JY6O-4CAIq8": {
+   "attempts": 0,
+   "note": "коротке: 48s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
+  },
   "JbfDNEfT1Ok": {
    "attempts": 0,
    "note": "коротке: 84s",
@@ -3161,6 +3191,12 @@
    "note": "DigestError: Не вдалося отримати дайджест: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try aga",
    "status": "failed",
    "ts": "2026-11-24T15:11:10+00:00"
+  },
+  "KaIvdumBXqc": {
+   "attempts": 0,
+   "note": "коротке: 522s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
   },
   "KffXVksaWHY": {
    "attempts": 0,
@@ -4037,6 +4073,12 @@
    "note": "DigestError: Не вдалося отримати дайджест: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try aga",
    "status": "failed",
    "ts": "2026-10-13T16:06:02+00:00"
+  },
+  "QW-r_A0oss4": {
+   "attempts": 0,
+   "note": "коротке: 114s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
   },
   "QWUIBFvomI8": {
    "attempts": 0,
@@ -5412,6 +5454,12 @@
    "status": "skipped",
    "ts": "2026-12-03T07:05:44+00:00"
   },
+  "_0wUOn2Vhuw": {
+   "attempts": 0,
+   "note": "коротке: 150s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
+  },
   "_3os_AE_zjk": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -5597,6 +5645,12 @@
    "note": "коротке: 164s",
    "status": "skipped",
    "ts": "2026-10-15T21:20:08+00:00"
+  },
+  "a5eLJH9xyNU": {
+   "attempts": 0,
+   "note": "коротке: 17s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
   },
   "a7hahsdi_p4": {
    "attempts": 0,
@@ -6828,6 +6882,12 @@
    "status": "skipped",
    "ts": "2026-10-06T22:38:22+00:00"
   },
+  "ijF-QqQzsZM": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 2/2 msg",
+   "status": "posted",
+   "ts": "2026-12-09T18:03:14+00:00"
+  },
   "ikTRw7W2u9g": {
    "attempts": 0,
    "note": "коротке: 164s",
@@ -7248,6 +7308,12 @@
    "status": "skipped",
    "ts": "2026-11-24T02:53:22+00:00"
   },
+  "lF3RKmMJhHI": {
+   "attempts": 0,
+   "note": "коротке: 57s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
+  },
   "lGDT3G7fcWs": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -7470,6 +7536,12 @@
    "status": "posted",
    "ts": "2026-10-17T00:29:06+00:00"
   },
+  "n5NhPgZlq3s": {
+   "attempts": 0,
+   "note": "коротке: 643s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
+  },
   "n5pWHCR9TKc": {
    "attempts": 0,
    "note": "коротке: 281s",
@@ -7589,6 +7661,12 @@
    "note": "коротке: 279s",
    "status": "skipped",
    "ts": "2026-11-06T21:28:17+00:00"
+  },
+  "nlhoFF8JOZQ": {
+   "attempts": 0,
+   "note": "коротке: 76s",
+   "status": "skipped",
+   "ts": "2026-12-09T17:52:59+00:00"
   },
   "nlzqpSPVF9U": {
    "attempts": 0,
