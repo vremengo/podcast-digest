@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 5,
+ "gemini_calls_today": 21,
  "gemini_day": "2026-12-16",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -1397,6 +1397,12 @@
    "note": "коротке: 671s",
    "status": "skipped",
    "ts": "2026-11-12T18:15:16+00:00"
+  },
+  "8DEN90VhnRo": {
+   "attempts": 0,
+   "note": "gemini-3.7-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-16T13:54:35+00:00"
   },
   "8DsalSn5tUk": {
    "attempts": 0,
@@ -7397,6 +7403,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-10-19T23:38:29+00:00"
+  },
+  "jff02Et8VvA": {
+   "attempts": 0,
+   "note": "gemini-3.5-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-16T13:41:28+00:00"
   },
   "jgWY66RaSrQ": {
    "attempts": 0,
