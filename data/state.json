@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 21,
+ "gemini_calls_today": 30,
  "gemini_day": "2026-12-16",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -359,6 +359,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-28T02:42:28+00:00"
+  },
+  "1VSE7szTivg": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-16T22:16:45+00:00"
   },
   "1_lX0m64-aI": {
    "attempts": 1,
@@ -2274,6 +2280,12 @@
    "status": "skipped",
    "ts": "2026-10-30T12:48:52+00:00"
   },
+  "EENtoGG5ktU": {
+   "attempts": 1,
+   "note": "DigestError: Не вдалося отримати дайджест: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': '",
+   "status": "failed",
+   "ts": "2026-12-16T22:10:37+00:00"
+  },
   "EGPWtYC9P4w": {
    "attempts": 0,
    "note": "коротке: 29s",
@@ -4128,6 +4140,12 @@
    "status": "skipped",
    "ts": "2026-10-21T13:44:41+00:00"
   },
+  "PYwEa22-e1o": {
+   "attempts": 0,
+   "note": "коротке: 570s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
+  },
   "PZZlVNlgj90": {
    "attempts": 0,
    "note": "коротке: 46s",
@@ -4271,6 +4289,12 @@
    "note": "коротке: 81s",
    "status": "skipped",
    "ts": "2026-12-11T01:30:12+00:00"
+  },
+  "QLEO98fUQZY": {
+   "attempts": 0,
+   "note": "коротке: 22s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "QMtY2ZVLyUY": {
    "attempts": 0,
@@ -5148,6 +5172,12 @@
    "status": "skipped",
    "ts": "2026-11-11T17:52:25+00:00"
   },
+  "VV8u21U3PWc": {
+   "attempts": 0,
+   "note": "коротке: 11s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
+  },
   "VdBshOWDRFc": {
    "attempts": 0,
    "note": "коротке: 127s",
@@ -5729,6 +5759,12 @@
    "note": "gemini-3.7-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-10-05T19:38:46+00:00"
+  },
+  "Zs9qvAN2BP8": {
+   "attempts": 0,
+   "note": "коротке: 172s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "ZuJ0zpzacqY": {
    "attempts": 0,
@@ -6384,6 +6420,12 @@
    "status": "posted",
    "ts": "2026-10-08T19:56:53+00:00"
   },
+  "cg-hhrSNXtg": {
+   "attempts": 0,
+   "note": "gemini-3.7-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-16T22:13:13+00:00"
+  },
   "ciSw0nsl-mA": {
    "attempts": 0,
    "note": "коротке: 34s",
@@ -6671,6 +6713,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-09-25T18:41:16+00:00"
+  },
+  "f98EPhCJnj4": {
+   "attempts": 0,
+   "note": "коротке: 617s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "fCSvrTEirdY": {
    "attempts": 0,
@@ -6966,6 +7014,12 @@
    "status": "posted",
    "ts": "2026-10-24T22:33:47+00:00"
   },
+  "hAFp6tGbgDs": {
+   "attempts": 0,
+   "note": "коротке: 15s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
+  },
   "hDuDwAG1_NM": {
    "attempts": 0,
    "note": "коротке: 11s",
@@ -7049,6 +7103,12 @@
    "note": "коротке: 136s",
    "status": "skipped",
    "ts": "2026-10-31T12:20:08+00:00"
+  },
+  "hadl0xiTINc": {
+   "attempts": 0,
+   "note": "коротке: 39s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "hd7TOvmyAxU": {
    "attempts": 0,
@@ -7799,6 +7859,12 @@
    "note": "коротке: 98s",
    "status": "skipped",
    "ts": "2026-12-16T02:15:19+00:00"
+  },
+  "m14FCo4Ny3c": {
+   "attempts": 0,
+   "note": "коротке: 26s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "m5YqY8iD9lg": {
    "attempts": 0,
@@ -9809,6 +9875,12 @@
    "note": "коротке: 14s",
    "status": "skipped",
    "ts": "2026-10-02T23:45:42+00:00"
+  },
+  "zg9Q9Pk3oyE": {
+   "attempts": 0,
+   "note": "коротке: 523s",
+   "status": "skipped",
+   "ts": "2026-12-16T22:10:35+00:00"
   },
   "zkzAYJg3QC0": {
    "attempts": 0,
