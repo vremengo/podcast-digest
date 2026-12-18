@@ -15,8 +15,8 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 27,
- "gemini_day": "2026-12-17",
+ "gemini_calls_today": 14,
+ "gemini_day": "2026-12-18",
  "videos": {
   "-2cAbQoJ0fg": {
    "attempts": 0,
@@ -59,6 +59,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-10-06T17:05:59+00:00"
+  },
+  "-CK2uckSnEM": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-18T01:41:16+00:00"
   },
   "-DZ6cndHq3E": {
    "attempts": 0,
@@ -779,6 +785,12 @@
    "note": "коротке: 26s",
    "status": "skipped",
    "ts": "2026-09-30T08:30:21+00:00"
+  },
+  "3lLpaKWWtYQ": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-18T01:35:44+00:00"
   },
   "3lshoSeuTZU": {
    "attempts": 0,
@@ -1895,6 +1907,18 @@
    "note": "коротке: 54s",
    "status": "skipped",
    "ts": "2026-11-17T23:29:19+00:00"
+  },
+  "AyC05lS1VPU": {
+   "attempts": 0,
+   "note": "коротке: 11s",
+   "status": "skipped",
+   "ts": "2026-12-18T01:28:38+00:00"
+  },
+  "B0lJEqKS67g": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-18T01:37:23+00:00"
   },
   "B6FAMw8FgX4": {
    "attempts": 0,
@@ -3444,6 +3468,12 @@
    "status": "skipped",
    "ts": "2026-12-09T17:52:59+00:00"
   },
+  "KfCfBW5h01g": {
+   "attempts": 0,
+   "note": "коротке: 11s",
+   "status": "skipped",
+   "ts": "2026-12-18T01:28:38+00:00"
+  },
   "KffXVksaWHY": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -3785,6 +3815,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-12-12T09:29:21+00:00"
+  },
+  "MpaUnwvFTvc": {
+   "attempts": 0,
+   "note": "коротке: 585s",
+   "status": "skipped",
+   "ts": "2026-12-18T01:28:38+00:00"
   },
   "MpkARD5pq-M": {
    "attempts": 1,
@@ -4823,6 +4859,12 @@
    "note": "gemini-3.7-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-06T21:58:15+00:00"
+  },
+  "T1YUTcY8RNo": {
+   "attempts": 0,
+   "note": "коротке: 58s",
+   "status": "skipped",
+   "ts": "2026-12-18T01:28:38+00:00"
   },
   "T31kO2LOpU4": {
    "attempts": 0,
@@ -9383,6 +9425,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-10-19T20:00:27+00:00"
+  },
+  "vUmvn2_WZw8": {
+   "attempts": 0,
+   "note": "коротке: 31s",
+   "status": "skipped",
+   "ts": "2026-12-18T01:28:38+00:00"
   },
   "vYi8WGdI_s0": {
    "attempts": 0,
