@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 20,
+ "gemini_calls_today": 29,
  "gemini_day": "2026-12-18",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -5910,6 +5910,12 @@
    "status": "skipped",
    "ts": "2026-12-03T07:05:44+00:00"
   },
+  "_01NWbcOxhU": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-18T15:20:55+00:00"
+  },
   "_0wUOn2Vhuw": {
    "attempts": 0,
    "note": "коротке: 150s",
@@ -7236,6 +7242,12 @@
    "status": "skipped",
    "ts": "2026-12-17T17:54:16+00:00"
   },
+  "hRbYC7zDbgw": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-18T15:14:39+00:00"
+  },
   "hRpYC94cXjo": {
    "attempts": 0,
    "note": "коротке: 21s",
@@ -7403,6 +7415,12 @@
    "note": "коротке: 611s",
    "status": "skipped",
    "ts": "2026-12-03T07:05:44+00:00"
+  },
+  "iFkEQIZ6PKY": {
+   "attempts": 0,
+   "note": "коротке: 126s",
+   "status": "skipped",
+   "ts": "2026-12-18T14:58:47+00:00"
   },
   "iGY7httJjQA": {
    "attempts": 0,
