@@ -1638,6 +1638,12 @@
    "status": "skipped",
    "ts": "2026-10-28T08:25:07+00:00"
   },
+  "9IgoKn2Joto": {
+   "attempts": 0,
+   "note": "коротке: 102s",
+   "status": "skipped",
+   "ts": "2026-12-19T18:22:15+00:00"
+  },
   "9JFGohx4E7U": {
    "attempts": 1,
    "note": "DigestError: Не вдалося отримати дайджест: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try aga",
@@ -3293,6 +3299,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-05T18:14:19+00:00"
+  },
+  "JKpwh_oWNpg": {
+   "attempts": 0,
+   "note": "коротке: 475s",
+   "status": "skipped",
+   "ts": "2026-12-19T18:22:15+00:00"
   },
   "JNcLmpm7Gds": {
    "attempts": 0,
@@ -9150,6 +9162,12 @@
    "status": "posted",
    "ts": "2026-11-11T18:12:29+00:00"
   },
+  "s6bx0hQoE10": {
+   "attempts": 0,
+   "note": "коротке: 380s",
+   "status": "skipped",
+   "ts": "2026-12-19T18:22:15+00:00"
+  },
   "sA5BN_ZFRAQ": {
    "attempts": 0,
    "note": "коротке: 18s",
@@ -10211,6 +10229,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-07T08:46:20+00:00"
+  },
+  "zQ6Y9CVXgQI": {
+   "attempts": 0,
+   "note": "коротке: 28s",
+   "status": "skipped",
+   "ts": "2026-12-19T18:22:15+00:00"
   },
   "zQZiHOpkq_s": {
    "attempts": 0,
