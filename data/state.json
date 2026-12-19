@@ -15,8 +15,8 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 35,
- "gemini_day": "2026-12-18",
+ "gemini_calls_today": 5,
+ "gemini_day": "2026-12-19",
  "videos": {
   "-2cAbQoJ0fg": {
    "attempts": 0,
@@ -269,6 +269,12 @@
    "note": "коротке: 168s",
    "status": "skipped",
    "ts": "2026-10-15T16:57:06+00:00"
+  },
+  "0dXre8NvyzY": {
+   "attempts": 0,
+   "note": "коротке: 25s",
+   "status": "skipped",
+   "ts": "2026-12-19T01:14:47+00:00"
   },
   "0uwWzdWdaWg": {
    "attempts": 0,
@@ -4662,6 +4668,12 @@
    "status": "posted",
    "ts": "2026-11-08T22:05:34+00:00"
   },
+  "RfkMwXTVQAY": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-19T01:20:33+00:00"
+  },
   "Rj8Q-YaYZFs": {
    "attempts": 0,
    "note": "коротке: 11s",
@@ -6666,6 +6678,12 @@
    "status": "skipped",
    "ts": "2026-10-23T23:07:15+00:00"
   },
+  "d-M1mV0rUmc": {
+   "attempts": 0,
+   "note": "gemini-3.7-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-19T01:23:05+00:00"
+  },
   "d4W5-miuAnk": {
    "attempts": 0,
    "note": "коротке: 22s",
@@ -6821,6 +6839,12 @@
    "note": "коротке: 55s",
    "status": "skipped",
    "ts": "2026-11-06T21:28:17+00:00"
+  },
+  "eHFoDTIDO-k": {
+   "attempts": 0,
+   "note": "коротке: 13s",
+   "status": "skipped",
+   "ts": "2026-12-19T01:14:47+00:00"
   },
   "eJaujmzlsDw": {
    "attempts": 0,
@@ -7049,6 +7073,12 @@
    "note": "коротке: 36s",
    "status": "skipped",
    "ts": "2026-10-30T12:48:52+00:00"
+  },
+  "fkXF5JDHB40": {
+   "attempts": 0,
+   "note": "коротке: 47s",
+   "status": "skipped",
+   "ts": "2026-12-19T01:14:47+00:00"
   },
   "foA3Iio0Uzs": {
    "attempts": 0,
@@ -10121,6 +10151,12 @@
    "note": "коротке: 665s",
    "status": "skipped",
    "ts": "2026-11-25T00:39:49+00:00"
+  },
+  "zBSRH-h4AQ8": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 2/2 msg",
+   "status": "posted",
+   "ts": "2026-12-19T01:16:30+00:00"
   },
   "zCcEYw-k72w": {
    "attempts": 0,
