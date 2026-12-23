@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 0,
+ "gemini_calls_today": 4,
  "gemini_day": "2026-12-23",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -806,9 +806,9 @@
   },
   "3fJywaF0pXM": {
    "attempts": 1,
-   "note": "DigestError: Не вдалося отримати дайджест: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The YouTube video cannot be processed: no supported video format is available for it.', 'status': '",
-   "status": "failed",
-   "ts": "2026-12-22T17:31:40+00:00"
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-23T13:42:42+00:00"
   },
   "3hloF_-qzyA": {
    "attempts": 0,
@@ -941,6 +941,12 @@
    "note": "коротке: 26s",
    "status": "skipped",
    "ts": "2026-11-16T20:24:57+00:00"
+  },
+  "4JPGgQqbnwE": {
+   "attempts": 0,
+   "note": "коротке: 87s",
+   "status": "skipped",
+   "ts": "2026-12-23T13:40:00+00:00"
   },
   "4LTLhycALKs": {
    "attempts": 0,
@@ -2052,6 +2058,12 @@
    "status": "skipped",
    "ts": "2026-12-22T23:00:06+00:00"
   },
+  "BEqDcIS72Xs": {
+   "attempts": 0,
+   "note": "коротке: 624s",
+   "status": "skipped",
+   "ts": "2026-12-23T13:40:00+00:00"
+  },
   "BGfccwWzrKw": {
    "attempts": 0,
    "note": "коротке: 39s",
@@ -2381,6 +2393,12 @@
    "note": "коротке: 14s",
    "status": "skipped",
    "ts": "2026-11-17T23:29:19+00:00"
+  },
+  "Dbe74IWj4U0": {
+   "attempts": 0,
+   "note": "коротке: 114s",
+   "status": "skipped",
+   "ts": "2026-12-23T13:40:00+00:00"
   },
   "Dgpsh1Cv_aw": {
    "attempts": 1,
@@ -3083,6 +3101,12 @@
    "note": "коротке: 548s",
    "status": "skipped",
    "ts": "2026-10-22T21:32:36+00:00"
+  },
+  "HPCOBnYgXvw": {
+   "attempts": 0,
+   "note": "коротке: 60s",
+   "status": "skipped",
+   "ts": "2026-12-23T13:40:00+00:00"
   },
   "HTzgC3FoYsI": {
    "attempts": 0,
@@ -5999,6 +6023,12 @@
    "note": "коротке: 11s",
    "status": "skipped",
    "ts": "2026-12-16T02:15:19+00:00"
+  },
+  "ZEheHVY89Iw": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-23T13:40:34+00:00"
   },
   "ZFD_F2kDdqo": {
    "attempts": 0,
@@ -10403,6 +10433,12 @@
    "note": "RemoteProtocolError: Server disconnected without sending a response.",
    "status": "failed",
    "ts": "2026-11-13T22:15:43+00:00"
+  },
+  "z-nrweCTOn0": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-23T13:41:03+00:00"
   },
   "z271lh2ZxeU": {
    "attempts": 0,
