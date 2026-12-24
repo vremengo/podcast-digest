@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 12,
+ "gemini_calls_today": 16,
  "gemini_day": "2026-12-24",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -4614,6 +4614,12 @@
    "status": "skipped",
    "ts": "2026-10-21T18:35:29+00:00"
   },
+  "QDxL5b0__sg": {
+   "attempts": 0,
+   "note": "коротке: 397s",
+   "status": "skipped",
+   "ts": "2026-12-24T13:45:16+00:00"
+  },
   "QEUTgbVhX_o": {
    "attempts": 0,
    "note": "коротке: 179s",
@@ -5454,6 +5460,12 @@
    "status": "posted",
    "ts": "2026-10-30T13:00:48+00:00"
   },
+  "UWYktifEeEc": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-24T13:53:01+00:00"
+  },
   "Uc6xXNBWjfc": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -5658,6 +5670,12 @@
    "status": "skipped",
    "ts": "2026-10-29T05:43:14+00:00"
   },
+  "WCQb6gdRYUc": {
+   "attempts": 0,
+   "note": "коротке: 97s",
+   "status": "skipped",
+   "ts": "2026-12-24T13:45:16+00:00"
+  },
   "WCwJKCIzCPk": {
    "attempts": 0,
    "note": "коротке: 40s",
@@ -5729,6 +5747,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-12-17T11:14:55+00:00"
+  },
+  "WdS_USVFNEE": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-24T13:55:04+00:00"
   },
   "Wh2_H2edtM4": {
    "attempts": 0,
@@ -9554,9 +9578,9 @@
   },
   "sOi1iQNYLSE": {
    "attempts": 1,
-   "note": "DigestError: Не вдалося отримати дайджест: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The caller does not have permission', 'status': 'PERMISSION_DENIED'}}",
-   "status": "failed",
-   "ts": "2026-12-23T19:56:22+00:00"
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-24T13:52:30+00:00"
   },
   "sPGql-s5bE0": {
    "attempts": 0,
