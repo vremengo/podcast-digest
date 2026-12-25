@@ -2100,6 +2100,12 @@
    "status": "skipped",
    "ts": "2026-12-13T01:58:59+00:00"
   },
+  "BIdVxOAfl4M": {
+   "attempts": 0,
+   "note": "коротке: 15s",
+   "status": "skipped",
+   "ts": "2026-12-25T19:47:44+00:00"
+  },
   "BJhFhQSuVd8": {
    "attempts": 0,
    "note": "коротке: 388s",
