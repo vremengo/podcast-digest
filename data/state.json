@@ -15,8 +15,8 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 19,
- "gemini_day": "2026-12-24",
+ "gemini_calls_today": 5,
+ "gemini_day": "2026-12-25",
  "videos": {
   "-2cAbQoJ0fg": {
    "attempts": 0,
@@ -1649,6 +1649,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-10-01T22:50:12+00:00"
+  },
+  "8y4iN0CFrHg": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-25T00:14:25+00:00"
   },
   "8ySD9XA19_Y": {
    "attempts": 0,
@@ -5736,6 +5742,12 @@
    "status": "skipped",
    "ts": "2026-12-08T04:59:25+00:00"
   },
+  "WIj96kJ0TUc": {
+   "attempts": 0,
+   "note": "коротке: 279s",
+   "status": "skipped",
+   "ts": "2026-12-25T00:10:58+00:00"
+  },
   "WLwH3Yc_uu4": {
    "attempts": 0,
    "note": "коротке: 92s",
@@ -9144,6 +9156,12 @@
    "status": "skipped",
    "ts": "2026-11-12T00:37:37+00:00"
   },
+  "pO6q7QHSJwQ": {
+   "attempts": 0,
+   "note": "коротке: 24s",
+   "status": "skipped",
+   "ts": "2026-12-25T00:10:58+00:00"
+  },
   "pRXMqm5bMFk": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -9173,6 +9191,12 @@
    "note": "коротке: 11s",
    "status": "skipped",
    "ts": "2026-10-06T22:38:22+00:00"
+  },
+  "pccDsR82Ta0": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-25T00:18:22+00:00"
   },
   "piHzLN-8S5s": {
    "attempts": 0,
@@ -9942,6 +9966,12 @@
    "status": "skipped",
    "ts": "2026-11-26T22:58:02+00:00"
   },
+  "ug9wBNxTMe8": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-25T00:17:19+00:00"
+  },
   "unSwfBnLDkU": {
    "attempts": 0,
    "note": "коротке: 160s",
@@ -10559,6 +10589,12 @@
    "note": "коротке: 94s",
    "status": "skipped",
    "ts": "2026-11-05T23:36:34+00:00"
+  },
+  "yki9mVN9xSs": {
+   "attempts": 0,
+   "note": "коротке: 358s",
+   "status": "skipped",
+   "ts": "2026-12-25T00:10:58+00:00"
   },
   "ykyt-M6s3PA": {
    "attempts": 0,
