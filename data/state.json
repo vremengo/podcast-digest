@@ -120,6 +120,12 @@
    "status": "skipped",
    "ts": "2026-11-20T01:45:43+00:00"
   },
+  "-XP__XwGRVE": {
+   "attempts": 0,
+   "note": "коротке: 125s",
+   "status": "skipped",
+   "ts": "2026-12-26T12:55:10+00:00"
+  },
   "-YMMRQ1qscI": {
    "attempts": 0,
    "note": "gemini-3.8-flash; 1/1 msg",
@@ -5963,6 +5969,12 @@
    "note": "коротке: 58s",
    "status": "skipped",
    "ts": "2026-12-17T02:21:03+00:00"
+  },
+  "XpH4NqKJIos": {
+   "attempts": 0,
+   "note": "коротке: 34s",
+   "status": "skipped",
+   "ts": "2026-12-26T12:55:10+00:00"
   },
   "XqF-IFHBCkM": {
    "attempts": 0,
