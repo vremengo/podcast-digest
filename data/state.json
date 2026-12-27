@@ -16,7 +16,7 @@
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
  "gemini_calls_today": 0,
- "gemini_day": "2026-12-26",
+ "gemini_day": "2026-12-27",
  "videos": {
   "-2cAbQoJ0fg": {
    "attempts": 0,
@@ -2411,6 +2411,12 @@
    "note": "коротке: 286s",
    "status": "skipped",
    "ts": "2026-12-11T01:30:12+00:00"
+  },
+  "DMhL3UD7x5I": {
+   "attempts": 0,
+   "note": "коротке: 44s",
+   "status": "skipped",
+   "ts": "2026-12-27T05:37:32+00:00"
   },
   "DQwcuXgAIA0": {
    "attempts": 0,
