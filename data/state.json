@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 0,
+ "gemini_calls_today": 9,
  "gemini_day": "2026-12-30",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -2423,6 +2423,12 @@
    "note": "коротке: 11s",
    "status": "skipped",
    "ts": "2026-11-12T23:39:15+00:00"
+  },
+  "Ca5dy9PsIb8": {
+   "attempts": 0,
+   "note": "коротке: 336s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
   },
   "Cgx4-8A6gxc": {
    "attempts": 0,
@@ -5526,6 +5532,12 @@
    "status": "failed",
    "ts": "2026-09-29T16:39:08+00:00"
   },
+  "TUIh4kQz3SA": {
+   "attempts": 0,
+   "note": "коротке: 13s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
+  },
   "TVF4OzLV8ow": {
    "attempts": 0,
    "note": "коротке: 27s",
@@ -6414,6 +6426,12 @@
    "status": "posted",
    "ts": "2026-10-21T13:50:08+00:00"
   },
+  "Z-tcFxXCPns": {
+   "attempts": 0,
+   "note": "gemini-3.6-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-30T21:00:52+00:00"
+  },
   "Z0YhLnyFr-E": {
    "attempts": 0,
    "note": "коротке: 491s",
@@ -6491,6 +6509,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-09-20T16:02:51+00:00"
+  },
+  "ZS2oH8n1FW8": {
+   "attempts": 0,
+   "note": "коротке: 98s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
   },
   "ZT4mpjx0JnE": {
    "attempts": 0,
@@ -8862,6 +8886,12 @@
    "status": "posted",
    "ts": "2026-11-04T12:12:31+00:00"
   },
+  "l_Z1hyhvwgw": {
+   "attempts": 0,
+   "note": "коротке: 484s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
+  },
   "la5zN0-pi_k": {
    "attempts": 0,
    "note": "коротке: 79s",
@@ -10416,6 +10446,12 @@
    "status": "posted",
    "ts": "2026-10-26T13:10:11+00:00"
   },
+  "v8-AMSrHFc4": {
+   "attempts": 0,
+   "note": "коротке: 43s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
+  },
   "vGCJ7diEtrw": {
    "attempts": 0,
    "note": "gemini-3.7-flash; 1/1 msg",
@@ -10439,6 +10475,12 @@
    "note": "коротке: 43s",
    "status": "skipped",
    "ts": "2026-12-22T23:00:06+00:00"
+  },
+  "vRvKJqx9iWM": {
+   "attempts": 0,
+   "note": "коротке: 56s",
+   "status": "skipped",
+   "ts": "2026-12-30T20:45:47+00:00"
   },
   "vS2IA9pq0Q4": {
    "attempts": 0,
