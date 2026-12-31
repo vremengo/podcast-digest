@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 3,
+ "gemini_calls_today": 11,
  "gemini_day": "2026-12-31",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -1758,6 +1758,12 @@
    "status": "posted",
    "ts": "2026-11-01T23:36:27+00:00"
   },
+  "90g-TNWjewo": {
+   "attempts": 0,
+   "note": "коротке: 43s",
+   "status": "skipped",
+   "ts": "2026-12-31T12:14:54+00:00"
+  },
   "91PKxXi-1m8": {
    "attempts": 0,
    "note": "gemini-3.7-flash; 1/1 msg",
@@ -3372,6 +3378,12 @@
    "status": "skipped",
    "ts": "2026-11-20T01:45:43+00:00"
   },
+  "HXrD7kddf9A": {
+   "attempts": 0,
+   "note": "gemini-3.7-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-31T12:24:33+00:00"
+  },
   "HcaejOboGlk": {
    "attempts": 0,
    "note": "коротке: 95s",
@@ -3719,6 +3731,12 @@
    "note": "коротке: 48s",
    "status": "skipped",
    "ts": "2026-10-30T19:19:20+00:00"
+  },
+  "JUIr6hHPl-M": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-31T12:19:10+00:00"
   },
   "JUw0z5xuh14": {
    "attempts": 0,
@@ -5916,6 +5934,12 @@
    "status": "skipped",
    "ts": "2026-12-16T22:10:35+00:00"
   },
+  "VaMAT0YWK3U": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2026-12-31T12:20:11+00:00"
+  },
   "VdBshOWDRFc": {
    "attempts": 0,
    "note": "коротке: 127s",
@@ -7769,6 +7793,12 @@
    "note": "коротке: 47s",
    "status": "skipped",
    "ts": "2026-10-14T07:34:28+00:00"
+  },
+  "fVsKzRb2n1A": {
+   "attempts": 0,
+   "note": "коротке: 114s",
+   "status": "skipped",
+   "ts": "2026-12-31T12:14:54+00:00"
   },
   "fWpvk3QJLHE": {
    "attempts": 0,
@@ -11225,6 +11255,12 @@
    "note": "коротке: 523s",
    "status": "skipped",
    "ts": "2026-12-16T22:10:35+00:00"
+  },
+  "ziDmifk9XRc": {
+   "attempts": 0,
+   "note": "коротке: 44s",
+   "status": "skipped",
+   "ts": "2026-12-31T12:14:54+00:00"
   },
   "zkzAYJg3QC0": {
    "attempts": 0,
