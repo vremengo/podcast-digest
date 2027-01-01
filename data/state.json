@@ -15,7 +15,7 @@
   "@yahoofinance": "UCEAZeUIeJs0IjQiqTCdVSIg",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg"
  },
- "gemini_calls_today": 15,
+ "gemini_calls_today": 21,
  "gemini_day": "2027-01-01",
  "videos": {
   "-2cAbQoJ0fg": {
@@ -1109,6 +1109,12 @@
    "note": "gemini-3.8-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-11-19T10:31:48+00:00"
+  },
+  "53leRzooW98": {
+   "attempts": 0,
+   "note": "коротке: 31s",
+   "status": "skipped",
+   "ts": "2027-01-01T09:42:17+00:00"
   },
   "55bbsV15Gmc": {
    "attempts": 0,
@@ -3876,6 +3882,12 @@
    "status": "skipped",
    "ts": "2026-10-15T21:20:08+00:00"
   },
+  "K1vKDc5Cytg": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2027-01-01T09:47:53+00:00"
+  },
   "K3rAk6pLlFg": {
    "attempts": 0,
    "note": "коротке: 148s",
@@ -5664,6 +5676,12 @@
    "status": "posted",
    "ts": "2026-10-08T13:36:22+00:00"
   },
+  "TelIbKuD_cw": {
+   "attempts": 0,
+   "note": "коротке: 105s",
+   "status": "skipped",
+   "ts": "2027-01-01T09:42:17+00:00"
+  },
   "TfWDQTJg4QI": {
    "attempts": 0,
    "note": "коротке: 686s",
@@ -6527,6 +6545,12 @@
    "note": "gemini-3.6-flash; 1/1 msg",
    "status": "posted",
    "ts": "2026-09-23T13:50:17+00:00"
+  },
+  "Yv5MwR3VVuk": {
+   "attempts": 0,
+   "note": "gemini-3.8-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2027-01-01T09:47:32+00:00"
   },
   "YvQ4BVTWfHI": {
    "attempts": 0,
@@ -8904,6 +8928,12 @@
    "status": "skipped",
    "ts": "2026-12-06T21:49:38+00:00"
   },
+  "kjpMxTT3ec0": {
+   "attempts": 0,
+   "note": "коротке: 51s",
+   "status": "skipped",
+   "ts": "2027-01-01T09:42:17+00:00"
+  },
   "kmhdkSgOGrQ": {
    "attempts": 0,
    "note": "коротке: 13s",
@@ -9491,6 +9521,12 @@
    "note": "коротке: 81s",
    "status": "skipped",
    "ts": "2026-12-11T01:30:12+00:00"
+  },
+  "oHfr5vLH7-o": {
+   "attempts": 0,
+   "note": "gemini-3.7-flash; 1/1 msg",
+   "status": "posted",
+   "ts": "2027-01-01T09:46:52+00:00"
   },
   "oLNjNeWanzg": {
    "attempts": 0,
