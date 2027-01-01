@@ -8910,6 +8910,12 @@
    "status": "posted",
    "ts": "2026-10-28T16:50:02+00:00"
   },
+  "kV22Y7K63JY": {
+   "attempts": 0,
+   "note": "коротке: 117s",
+   "status": "skipped",
+   "ts": "2027-01-01T23:32:13+00:00"
+  },
   "kVrbqGu1NQM": {
    "attempts": 0,
    "note": "gemini-3.6-flash; 1/1 msg",
